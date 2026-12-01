@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis Mobile Assistant",
+  "description": "Voice-first personal phone controller for Android apps, calls, messaging, device settings, daily schedule, and reminders.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
